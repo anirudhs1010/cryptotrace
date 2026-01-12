@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Data/output artifacts
+out.*
+*.graphml
+*.csv
+*.dot
+*.html
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env

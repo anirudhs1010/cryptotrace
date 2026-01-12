@@ -1,4 +1,4 @@
-## somecryptothing: Ethereum transaction tracer (Etherscan)
+## cryptotrace: Ethereum transaction tracer (Etherscan)
 
 This is a small **currency routing / transaction tracing** CLI that:
 
